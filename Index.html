@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Sunflower</title>
+  <style>
+    body {
+      margin:0;
+      font-family:"Comic Sans MS", Arial, sans-serif;
+      background:#fdf6e3;
+      text-align:center;
+    }
+    h1 {
+      margin:20px 0 10px;
+      font-size:clamp(2rem,5vw,3rem);
+      color:#4b2e10;
+    }
+        h2 {
+      margin:15px 0 10px;
+      font-size:clamp(1rem,3vw,2rem);
+      color:#4b2e10;
+    }
+    .flower-wrapper {
+      margin-top:15px;
+      display:inline-block;
+    }
+    svg {
+      width:400px;
+      max-width:90vw;
+    }
+    .footer {
+      font-size:clamp(1.2rem,3vw,1.6rem);
+      color:#4b2e10;
+      margin:18px 0 28px;
+    }
+    .footer span {
+      color:red;
+      font-size:1.3em;
+    }
+    .petals {
+      transform-origin:150px 150px;
+      animation:rotate-petals 8s linear infinite;
+    }
+    @keyframes rotate-petals {
+      0% {transform:rotate(0deg);}
+      100% {transform:rotate(360deg);}
+    }
+  </style>
+</head>
+<body>
+
+<h1>Sunflower For You</h1>
+<h2> "Espero tengas un bonito dia y que te guste este pequeño detalle" </h2>
+
+<div class="flower-wrapper">
+  <svg viewBox="0 0 300 520" xmlns="http://www.w3.org/2000/svg">
+    <!-- Gradientes -->
+    <defs>
+      <linearGradient id="potGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#8b4513"/>
+        <stop offset="100%" stop-color="#5c3412"/>
+      </linearGradient>
+      <linearGradient id="leafGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#4CAF50"/>
+        <stop offset="100%" stop-color="#1B5E20"/>
+      </linearGradient>
+      <linearGradient id="stemGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#3fa73f"/>
+        <stop offset="100%" stop-color="#1b5e20"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Hojas detrás -->
+    <path d="M150 260 C110 240,105 300,150 285 Z"
+          fill="url(#leafGradient)" stroke="#1b5e20" stroke-width="1.5"/>
+    <path d="M150 300 C190 280,195 340,150 325 Z"
+          fill="url(#leafGradient)" stroke="#1b5e20" stroke-width="1.5"/>
+
+    <!-- Tallo encima de las hojas -->
+    <path d="M150 190
+             C148 260,152 330,150 400"
+          stroke="url(#stemGradient)"
+          stroke-width="12"
+          fill="none"
+          stroke-linecap="round"/>
+
+    <!-- Pétalos -->
+    <g class="petals" fill="#ffeb3b" stroke="#d4b100" stroke-width="2.5">
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(0 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(45 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(90 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(135 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(180 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(225 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(270 150 150) translate(0 35)"/>
+      <ellipse cx="150" cy="95" rx="30" ry="50" transform="rotate(315 150 150) translate(0 35)"/>
+    </g>
+
+    <!-- Centro -->
+    <circle cx="150" cy="150" r="45" fill="#6b3e14"/>
+
+    <!-- Carita -->
+    <circle cx="140" cy="140" r="6" fill="#000"/>
+    <circle cx="160" cy="140" r="6" fill="#000"/>
+    <path d="M136 158 q14 16 28 0"
+          stroke="#000" stroke-width="2.5"
+          fill="none" stroke-linecap="round"/>
+
+    <!-- Maceta por delante del tallo -->
+    <g>
+      <rect x="90" y="400" width="120" height="20" rx="5" ry="5"
+            fill="url(#potGradient)" stroke="#3d1d0a" stroke-width="2"/>
+      <polygon points="100,420 200,420 180,500 120,500"
+               fill="url(#potGradient)" stroke="#3d1d0a" stroke-width="2"/>
+    </g>
+  </svg>
+</div>
+
+<div class="footer">
+  I Love You Moon <span>❤️🌑</span>
+</div>
+
+</body>
+</html>
